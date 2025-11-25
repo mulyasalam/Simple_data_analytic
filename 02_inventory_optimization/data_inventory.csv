@@ -1,0 +1,16 @@
+product_id,product_name,avg_daily_demand,lead_time_days,safety_stock,current_stock
+P001,Product_1,43,10,74,817
+P002,Product_2,56,5,83,896
+P003,Product_3,33,4,70,363
+P004,Product_4,19,14,40,304
+P005,Product_5,47,8,92,799
+P006,Product_6,12,4,37,144
+P007,Product_7,25,3,108,475
+P008,Product_8,43,14,79,301
+P009,Product_9,23,14,33,414
+P010,Product_10,27,19,28,135
+P011,Product_11,15,12,109,120
+P012,Product_12,15,18,72,90
+P013,Product_13,28,17,149,336
+P014,Product_14,57,17,103,456
+P015,Product_15,40,14,111,240
